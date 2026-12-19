@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Trivana Hotel</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <strong>Trivana Hotel</strong>
+        <span>Selebi Phikwe, Botswana</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms &amp; Rates</a></li>
+        <li><a href="amenities.html">Pool &amp; Corporate</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" style="width:auto;padding:0 10px;font-size:0.8rem;">Dark</button>
+        <a href="https://wa.me/26772706831" target="_blank" class="btn btn-wa">Book</a>
+        <button id="mobileToggle" class="icon-btn mobile-toggle">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact &amp; Location</h1>
+      <p>5165 Independence Rd, Selebi Phikwe, Botswana.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <h2 style="margin-bottom:14px;">Send an inquiry</h2>
+        <form class="js-inquiry-form" style="display:flex; flex-direction:column; gap:14px;">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone / WhatsApp</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email">
+          </div>
+          <div class="field">
+            <label for="message">Dates / Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <div class="field">
+            <label for="channel">Send via</label>
+            <select id="channel" name="channel">
+              <option value="whatsapp">WhatsApp (72 706 831)</option>
+              <option value="email">Email (axiomiqdigitalinnovation@gmail.com)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Inquiry</button>
+        </form>
+      </div>
+
+      <div>
+        <h2 style="margin-bottom:14px;">Direct Details</h2>
+        <p style="margin-bottom:8px;"><strong>WhatsApp:</strong> <a href="https://wa.me/26772706831" target="_blank">+267 72 706 831</a></p>
+        <p style="margin-bottom:8px;"><strong>Email:</strong> <a href="mailto:axiomiqdigitalinnovation@gmail.com">axiomiqdigitalinnovation@gmail.com</a></p>
+        <p style="margin-bottom:20px;"><strong>Address:</strong> 5165 Independence Rd, Selebi Phikwe</p>
+
+        <iframe
+          title="Trivana Hotel Map"
+          width="100%"
+          height="280"
+          style="border:1px solid var(--border); border-radius:8px;"
+          loading="lazy"
+          src="https://maps.google.com/maps?q=Selebi%20Phikwe%20Independence%20Rd%20Botswana&t=&z=14&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>Trivana Hotel</h4><p>5165 Independence Rd, Selebi Phikwe, Botswana.</p></div>
+        <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms &amp; Rates</a></li><li><a href="amenities.html">Pool &amp; Corporate</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Direct</h4><ul><li><a href="https://wa.me/26772706831" target="_blank">WhatsApp: 72 706 831</a></li><li><a href="mailto:axiomiqdigitalinnovation@gmail.com">axiomiqdigitalinnovation@gmail.com</a></li></ul></div>
+        <div><h4>Hours</h4><p>Pool: 07:00 – 20:00</p></div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Trivana Hotel.</span>
+        <span>Built by Axiomiq Digital Innovations</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/26772706831" target="_blank" class="wa-float">WhatsApp Us</a>
+  <script src="js/main.js"></script>
+</body>
+</html>
